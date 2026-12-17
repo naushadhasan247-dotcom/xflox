@@ -1,0 +1,6 @@
+{
+  "name": "Xflox",
+  "description": "Social video, mutual-follow messaging, and live calling app with dark neon curved dock UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
